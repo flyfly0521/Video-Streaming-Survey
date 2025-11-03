@@ -74,9 +74,9 @@ classic streaming techniques and **modern AI/ML-based methods**, especially the 
 25. `['ICLR'25]` LongVILA: Scaling Long-Context Visual Language Models for Long Videos[[PDF](https://arxiv.org/pdf/2408.10188)], [[Code](https://github.com/NVlabs/VILA/tree/main/longvila)]
 26. `['ICLR'25]` TimeSuite: Improving MLLMs for Long Video Understanding via Grounded Tuning[[PDF](https://arxiv.org/pdf/2410.19702)], [[Code](https://github.com/OpenGVLab/TimeSuite)]
 27. `['arXiv'25]` LiveVLM: Efficient Online Video Understanding via Streaming-Oriented KV Cache and Retrieval[[PDF](https://arxiv.org/abs/2505.15269)]
-28. `['ICLR'25]` Streaming Video Question-Answering with In-context Video KV-Cache Retrieval[[PDF](https://arxiv.org/pdf/2503.00540)]
+28. `['arXiv'24]` Flash-VStream: Memory-Based Real-Time Understanding for Long Video Streams[[PDF](https://arxiv.org/pdf/2406.08085)]
 29. `['arXiv'23]`Audio-Visual LLM for Video Understanding[[PDF](https://arxiv.org/pdf/2312.06720)]
-30. `['CVPR'24]`Video-MME: The First-Ever Comprehensive Evaluation Benchmark of Multi-modal LLMs in Video Analysis[[PDF](https://arxiv.org/pdf/2405.21075)]
+30. `['arXiv'25]`Memory Helps, but Confabulation Misleads: Understanding Streaming Events in Videos with MLLMs[[PDF](https://arxiv.org/pdf/2502.15457)]
 31. `['arXiv'24]`SlowFast-LLaVA: A Strong Training-Free Baseline for Video Large Language Models[[PDF](https://arxiv.org/pdf/2407.15841)]
 32. `['IEEE Transactions on Pattern Analysis and Machine Intelligence'24]`MovieChat+: Question-aware Sparse Memory for Long Video Question Answering[[PDF](https://arxiv.org/pdf/2404.17176)]
 33. `['Neural Information Processing Systems'24]`E.T. Bench: Towards Open-Ended Event-Level Video-Language Understanding[[PDF](https://arxiv.org/pdf/2409.18111)]
@@ -101,7 +101,7 @@ classic streaming techniques and **modern AI/ML-based methods**, especially the 
 6. `['ICLR'25]` SVBENCH: A BENCHMARK WITH TEMPORAL MULTI TURN DIALOGUES FOR STREAMING VIDEO UNDER STANDING [[PDF](https://arxiv.org/pdf/2502.10810)], [[Code](https://yzy-bupt.github.io/SVBench/)]
 7. `['arXiv'23]` BVI-Artefact: An Artefact Detection Benchmark Dataset for Streamed Videos [[PDF](https://arxiv.org/pdf/2312.08859)], [[Code](https://chenfeng-bristol.github.io/BVI-Artefact/)]
 8. `['arXiv'23]` Bitstream-corrupted Video Recovery:A Novel Benchmark Dataset and Method [[PDF](https://arxiv.org/pdf/2309.13890)], [[Code](https://github.com/LIUTIGHE/BSCV-Dataset)]
-
+9. `['CVPR'24]`Video-MME: The First-Ever Comprehensive Evaluation Benchmark of Multi-modal LLMs in Video Analysis[[PDF](https://arxiv.org/pdf/2405.21075)]
 
 ### Challenges and Future Directions
  1. `['IEEE Open Journal of the Communications Society'24]` Real-Time Immersive Aerial Video Streaming: A Comprehensive Survey, Benchmarking, and Open Challenges [[PDF](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10668820)]
